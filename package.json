@@ -27,6 +27,5 @@
     "sveltekit-pdf-renderer": "0.3.0",
     "typescript": "^6.0.3",
     "vite": "^8.0.16"
-  },
-  "packageManager": "pnpm@12.10.1"
+  }
 }
