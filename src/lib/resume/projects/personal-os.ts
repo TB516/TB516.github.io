@@ -17,20 +17,21 @@ export const personalOS = {
     {
       title: "Builds and updates",
       paragraphs: [
-        "Renovate opens dependency update pull requests for upstream components and tools. GitHub Actions validates OS changes in pull requests and publishes built images to GHCR with date-based and commit tags.",
+        "Renovate runs as a GitHub App and opens dependency update pull requests for upstream components and tools, merging ones that need no build and requesting my review on the rest. GitHub Actions validates OS changes in pull requests and publishes built images to GHCR with date-based and commit tags.",
       ],
       bullets: [
         "Configured installed systems to check for bootc updates and stage them for the next user-initiated reboot.",
+        "Signed published images and configured installed systems to accept only OS updates signed by the project's key.",
+        "Enabled Secure Boot using Dakota's signed kernel and boot chain.",
       ],
     },
     {
-      title: "Bring-up and validation",
+      title: "Daily use and testing",
       paragraphs: [
-        "I installed the image onto a fresh virtual disk and tested it in QEMU/KVM through GNOME initial setup, login, and reboot. The validation covered persistent writable state, native and Flatpak applications, container networking, virtualization, and desktop integration.",
+        "Personal OS is my daily desktop. Changes that affect the running system are tested on a fresh install in a disposable QEMU/KVM virtual machine, and each pull request records what was checked.",
       ],
       bullets: [
-        "Diagnosed and fixed image composition, initramfs boot, Docker and firewalld, and GNOME Shell extension installation issues found during bring-up.",
-        "Documented what was tested and kept unfinished installer, update, hardware, and Secure Boot work explicit.",
+        "Diagnosed and fixed image composition, initramfs boot, background update, Docker and firewalld, and GNOME Shell extension installation issues.",
       ],
     },
   ],
@@ -39,8 +40,8 @@ export const personalOS = {
   summary:
     "A personal variation on Project Bluefin's Dakota, reusing upstream components with a different system configuration and application selection.",
   highlights: [
-    "Maintain a personal variation on Project Bluefin's Dakota, with automated dependency updates, validated bootc image builds, and versioned publishing to GHCR.",
-    "Tested installation, reboot persistence, desktop applications, and Docker and Podman networking in virtual machines.",
+    "Maintain my daily desktop OS, a variation on Project Bluefin's Dakota, with automated dependency updates, validated bootc image builds, and signed, versioned publishing to GHCR.",
+    "Enabled Secure Boot and signature-verified OS updates, with each system-level change tested on a fresh virtual machine install.",
   ],
   keywords: [
     "Linux",
@@ -51,8 +52,11 @@ export const personalOS = {
     "OCI",
     "systemd",
     "Btrfs",
+    "Secure Boot",
+    "Image signing",
     "Podman",
     "QEMU/KVM",
+    "Renovate",
     "GitHub Actions",
   ],
   links: [

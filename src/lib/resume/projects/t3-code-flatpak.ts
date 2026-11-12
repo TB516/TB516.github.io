@@ -24,15 +24,25 @@ export const t3CodeFlatpak = {
       bullets: [
         "Published a signed Flatpak repository on GitHub Pages with AppStream metadata and rollback history.",
         "Added daily release checks that open draft update pull requests and validate packages before publication.",
+        "Extended upstream's launch check into Flatpak end-to-end tests: CI installs the built Flatpak, launches it headless, and uses Playwright to check where the sandbox meets the host, including host agents, downloads, terminals, and editors. The same checks run locally with Docker or Podman.",
       ],
     },
   ],
   highlights: [
     "Adapted T3 Code's TypeScript/Electron desktop so AI agents, terminals, and development tools run on the host while the interface runs inside Flatpak.",
     "Fixed folder-picker portal paths and added Flatpak editor discovery, with automated tests for both integrations.",
-    "Published a signed Flatpak repository with GitHub Actions release automation and update validation.",
+    "Published a signed Flatpak repository with GitHub Actions release automation and Flatpak end-to-end tests.",
   ],
-  keywords: ["Flatpak", "Linux", "TypeScript", "Electron", "Shell", "GitHub Actions", "AppStream"],
+  keywords: [
+    "Flatpak",
+    "Linux",
+    "TypeScript",
+    "Electron",
+    "Playwright",
+    "Shell",
+    "GitHub Actions",
+    "AppStream",
+  ],
   links: [
     {
       label: "GitHub",

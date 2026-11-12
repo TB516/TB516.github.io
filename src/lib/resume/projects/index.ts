@@ -1,7 +1,7 @@
 import { compareDatePeriods } from "../dates";
 import type { ResumeEntry } from "../schema";
 import { bluefin } from "./bluefin";
-import { flatpakSshDevTemplate } from "./flatpak-ssh-dev-template";
+import { flatpakDevCli } from "./flatpak-dev-cli";
 import { heliumPackaging } from "./helium-packaging";
 import { mixamp } from "./mixamp";
 import { personalOS } from "./personal-os";
@@ -14,7 +14,7 @@ export const projects: ResumeEntry[] = [
   bluefin,
   sveltekitPdfRenderer,
   mixamp,
-  flatpakSshDevTemplate,
+  flatpakDevCli,
   t3CodeFlatpak,
   heliumPackaging,
   r2modman,

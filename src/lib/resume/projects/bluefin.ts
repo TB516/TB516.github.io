@@ -14,7 +14,7 @@ export const bluefin = {
     {
       title: "Installer display",
       paragraphs: [
-        "Bluefin Server is a Linux server operating system built from freedesktop-sdk, with image-based updates and atomic rollbacks. Its interactive installer followed the system console to a serial terminal. I investigated the issue and contributed a fix with AI-agent assistance, using the local virtual console so the interface appears on the machine’s monitor while retaining serial boot diagnostics.",
+        "Bluefin Server is a Linux server operating system built from freedesktop-sdk, with image-based updates and atomic rollbacks. Its interactive installer followed the system console to a serial terminal. I investigated the issue and contributed a merged fix with AI-agent assistance, using the local virtual console so the interface appears on the machine’s monitor while retaining serial boot diagnostics.",
       ],
       bullets: [
         "Tested installation on physical hardware and verified that the installed system booted successfully.",

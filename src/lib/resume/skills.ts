@@ -3,7 +3,7 @@ import type { SkillGroup } from "./schema";
 export const skills = [
   {
     name: "Languages",
-    keywords: ["TypeScript", "JavaScript", "C#", "Java", "C++", "Python"],
+    keywords: ["TypeScript", "JavaScript", "Go", "C#", "Java", "C++", "Python"],
   },
   {
     name: "Frameworks & Libraries",
